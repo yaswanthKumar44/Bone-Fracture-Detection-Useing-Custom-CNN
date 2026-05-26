@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bone AI Sol</string>
+    <string name="title_activity_main">Bone AI Sol</string>
+    <string name="package_name">com.yashy.fractudetect</string>
+    <string name="custom_url_scheme">com.yashy.fractudetect</string>
+</resources>
